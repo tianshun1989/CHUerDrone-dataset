@@ -1,0 +1,13 @@
+# CHUerDrone dataset config for ultralytics
+# 论文: 面向智能交通监控的无人机航拍车辆目标检测优化
+# 注意: path 必须改成你机器上的绝对路径(ultralytics 对相对 path 按 datasets_dir 解析)
+
+path: /ABSOLUTE/PATH/TO/CHUerDrone   # <-- 修改这里
+train: train/images
+val: val/images
+test: test/images
+
+names:
+  0: car
+  1: truck
+  2: van
