@@ -108,7 +108,7 @@ publication):
 ```bibtex
 @article{chuerdrone2026,
   title  = {面向智能交通监控的无人机航拍车辆目标检测优化},
-  author = {TODO},
+  author = {Tian, Shun and Hu, Wencheng and Lin, Dingli and Ma, Shuangxu and Zhao, Chen},
   journal= {北京交通大学学报},
   year   = {2026}
 }
@@ -116,8 +116,10 @@ publication):
 
 ## License
 
-Dataset released for research purposes. TODO: confirm with authors — CC BY 4.0
-recommended for datasets.
+This dataset is licensed under the [Creative Commons Attribution 4.0
+International License](LICENSE) (CC BY 4.0). You may share and adapt the
+material for any purpose, provided that appropriate credit is given, a link to
+the license is supplied, and any changes are indicated.
 
 ## Acknowledgements
 
