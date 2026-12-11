@@ -5,6 +5,16 @@ It was introduced in the paper *"面向智能交通监控的无人机航拍车�
 UAV-Aerial Vehicle Object Detection for Intelligent Traffic Monitoring), Beijing Jiaotong
 University Journal.
 
+**数据来源 / Dataset source**
+
+长安大学田顺课题组（交通气象与行车安全技术课题组）
+
+Tian Shun Research Group (Transportation Meteorology and Driving Safety Technology Research Group), Chang’an University
+
+**联系方式 / Contact**
+
+E-mail:tianshun@chd.edu.cn
+
 <p align="center">
   <img src="preview/grid_preview.jpg" alt="CHUerDrone sample images" width="720">
 </p>
